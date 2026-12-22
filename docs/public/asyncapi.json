@@ -28,25 +28,24 @@
   "channels": {
     "bridgeState": {
       "address": "bluetooth/bridge/state",
-      "description": "The bridge's availability, retained. `offline` is also the bridge's last will.",
       "messages": {
         "BridgeState": {
           "$ref": "#/components/messages/BridgeState"
         }
-      }
+      },
+      "description": "The bridge's availability, retained. `offline` is also the bridge's last will."
     },
     "bridgeInfo": {
       "address": "bluetooth/bridge/info",
-      "description": "The bridge and its controller, retained.",
       "messages": {
         "BridgeInfo": {
           "$ref": "#/components/messages/BridgeInfo"
         }
-      }
+      },
+      "description": "The bridge and its controller, retained."
     },
     "bridgeEvent": {
       "address": "bluetooth/bridge/event",
-      "description": "Connections, pairing, notifications, writes to the bridge's GATT server and periodic advertising reports, as they happen. `type` names the event.",
       "messages": {
         "Connected": {
           "$ref": "#/components/messages/Connected"
@@ -84,11 +83,11 @@
         "ScanRequest": {
           "$ref": "#/components/messages/ScanRequest"
         }
-      }
+      },
+      "description": "Connections, pairing, notifications, writes to the bridge's GATT server and periodic advertising reports, as they happen. `type` names the event."
     },
     "meshEvent": {
       "address": "bluetooth/mesh/event",
-      "description": "Unprovisioned devices heard and access messages to the bridge. Only with `mesh.enabled`. `type` names the event.",
       "messages": {
         "Unprovisioned": {
           "$ref": "#/components/messages/Unprovisioned"
@@ -96,11 +95,11 @@
         "AccessMessage": {
           "$ref": "#/components/messages/AccessMessage"
         }
-      }
+      },
+      "description": "Unprovisioned devices heard and access messages to the bridge. Only with `mesh.enabled`. `type` names the event."
     },
     "scanReport": {
       "address": "bluetooth/scan/{address}",
-      "description": "Every advertisement after duplicate filtering, parsed, with any beacon or sensor frames decoded. Only with `scan.publish_reports`.",
       "messages": {
         "ScanReport": {
           "$ref": "#/components/messages/ScanReport"
@@ -114,11 +113,11 @@
             "A4C138000001"
           ]
         }
-      }
+      },
+      "description": "Every advertisement after duplicate filtering, parsed, with any beacon or sensor frames decoded. Only with `scan.publish_reports`."
     },
     "deviceState": {
       "address": "bluetooth/device/{address}",
-      "description": "A device's decoded readings, for devices whose advertisements carry any (BTHome, KKM, Ruuvi, Eddystone TLM). Home Assistant's entities read it.",
       "messages": {
         "DeviceState": {
           "$ref": "#/components/messages/DeviceState"
@@ -132,20 +131,20 @@
             "A4C138000001"
           ]
         }
-      }
+      },
+      "description": "A device's decoded readings, for devices whose advertisements carry any (BTHome, KKM, Ruuvi, Eddystone TLM). Home Assistant's entities read it."
     },
     "infoRequest": {
       "address": "bluetooth/bridge/request/info",
-      "description": "The controller's address and capabilities.",
       "messages": {
         "EmptyRequest": {
           "$ref": "#/components/messages/EmptyRequest"
         }
-      }
+      },
+      "description": "The controller's address and capabilities."
     },
     "infoResponse": {
       "address": "bluetooth/bridge/response/info",
-      "description": "The answer to `info`.",
       "messages": {
         "InfoResponse": {
           "$ref": "#/components/messages/InfoResponse"
@@ -153,20 +152,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `info`."
     },
     "scanStartRequest": {
       "address": "bluetooth/bridge/request/scan/start",
-      "description": "Start scanning, or restart it with another configuration.",
       "messages": {
         "ScanStartRequest": {
           "$ref": "#/components/messages/ScanStartRequest"
         }
-      }
+      },
+      "description": "Start scanning, or restart it with another configuration."
     },
     "scanStartResponse": {
       "address": "bluetooth/bridge/response/scan/start",
-      "description": "The answer to `scan/start`.",
       "messages": {
         "DoneResponse": {
           "$ref": "#/components/messages/DoneResponse"
@@ -174,20 +173,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `scan/start`."
     },
     "scanStopRequest": {
       "address": "bluetooth/bridge/request/scan/stop",
-      "description": "Stop scanning.",
       "messages": {
         "EmptyRequest": {
           "$ref": "#/components/messages/EmptyRequest"
         }
-      }
+      },
+      "description": "Stop scanning."
     },
     "scanStopResponse": {
       "address": "bluetooth/bridge/response/scan/stop",
-      "description": "The answer to `scan/stop`.",
       "messages": {
         "DoneResponse": {
           "$ref": "#/components/messages/DoneResponse"
@@ -195,20 +194,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `scan/stop`."
     },
     "connectRequest": {
       "address": "bluetooth/bridge/request/connect",
-      "description": "Connect to a device as central.",
       "messages": {
         "ConnectRequest": {
           "$ref": "#/components/messages/ConnectRequest"
         }
-      }
+      },
+      "description": "Connect to a device as central."
     },
     "connectResponse": {
       "address": "bluetooth/bridge/response/connect",
-      "description": "The answer to `connect`.",
       "messages": {
         "ConnectResponse": {
           "$ref": "#/components/messages/ConnectResponse"
@@ -216,20 +215,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `connect`."
     },
     "disconnectRequest": {
       "address": "bluetooth/bridge/request/disconnect",
-      "description": "Close a connection.",
       "messages": {
         "HandleRequest": {
           "$ref": "#/components/messages/HandleRequest"
         }
-      }
+      },
+      "description": "Close a connection."
     },
     "disconnectResponse": {
       "address": "bluetooth/bridge/response/disconnect",
-      "description": "The answer to `disconnect`.",
       "messages": {
         "DoneResponse": {
           "$ref": "#/components/messages/DoneResponse"
@@ -237,20 +236,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `disconnect`."
     },
     "connectionsRequest": {
       "address": "bluetooth/bridge/request/connections",
-      "description": "The open connections.",
       "messages": {
         "EmptyRequest": {
           "$ref": "#/components/messages/EmptyRequest"
         }
-      }
+      },
+      "description": "The open connections."
     },
     "connectionsResponse": {
       "address": "bluetooth/bridge/response/connections",
-      "description": "The answer to `connections`.",
       "messages": {
         "ConnectionsResponse": {
           "$ref": "#/components/messages/ConnectionsResponse"
@@ -258,20 +257,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `connections`."
     },
     "connectionParamsRequest": {
       "address": "bluetooth/bridge/request/connection/params",
-      "description": "Ask for new connection parameters.",
       "messages": {
         "ConnectionParamsRequest": {
           "$ref": "#/components/messages/ConnectionParamsRequest"
         }
-      }
+      },
+      "description": "Ask for new connection parameters."
     },
     "connectionParamsResponse": {
       "address": "bluetooth/bridge/response/connection/params",
-      "description": "The answer to `connection/params`.",
       "messages": {
         "ConnectionParamsResponse": {
           "$ref": "#/components/messages/ConnectionParamsResponse"
@@ -279,20 +278,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `connection/params`."
     },
     "connectionPhyRequest": {
       "address": "bluetooth/bridge/request/connection/phy",
-      "description": "Ask for other PHYs on a connection.",
       "messages": {
         "ConnectionPhyRequest": {
           "$ref": "#/components/messages/ConnectionPhyRequest"
         }
-      }
+      },
+      "description": "Ask for other PHYs on a connection."
     },
     "connectionPhyResponse": {
       "address": "bluetooth/bridge/response/connection/phy",
-      "description": "The answer to `connection/phy`.",
       "messages": {
         "ConnectionPhyResponse": {
           "$ref": "#/components/messages/ConnectionPhyResponse"
@@ -300,20 +299,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `connection/phy`."
     },
     "connectionDataLengthRequest": {
       "address": "bluetooth/bridge/request/connection/data_length",
-      "description": "Set the largest packets the bridge sends on a connection.",
       "messages": {
         "ConnectionDataLengthRequest": {
           "$ref": "#/components/messages/ConnectionDataLengthRequest"
         }
-      }
+      },
+      "description": "Set the largest packets the bridge sends on a connection."
     },
     "connectionDataLengthResponse": {
       "address": "bluetooth/bridge/response/connection/data_length",
-      "description": "The answer to `connection/data_length`.",
       "messages": {
         "DoneResponse": {
           "$ref": "#/components/messages/DoneResponse"
@@ -321,20 +320,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `connection/data_length`."
     },
     "connectionRssiRequest": {
       "address": "bluetooth/bridge/request/connection/rssi",
-      "description": "Read a connection's signal strength.",
       "messages": {
         "HandleRequest": {
           "$ref": "#/components/messages/HandleRequest"
         }
-      }
+      },
+      "description": "Read a connection's signal strength."
     },
     "connectionRssiResponse": {
       "address": "bluetooth/bridge/response/connection/rssi",
-      "description": "The answer to `connection/rssi`.",
       "messages": {
         "ConnectionRssiResponse": {
           "$ref": "#/components/messages/ConnectionRssiResponse"
@@ -342,20 +341,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `connection/rssi`."
     },
     "gattMtuRequest": {
       "address": "bluetooth/bridge/request/gatt/mtu",
-      "description": "Exchange the ATT MTU with a peer.",
       "messages": {
         "GattMtuRequest": {
           "$ref": "#/components/messages/GattMtuRequest"
         }
-      }
+      },
+      "description": "Exchange the ATT MTU with a peer."
     },
     "gattMtuResponse": {
       "address": "bluetooth/bridge/response/gatt/mtu",
-      "description": "The answer to `gatt/mtu`.",
       "messages": {
         "GattMtuResponse": {
           "$ref": "#/components/messages/GattMtuResponse"
@@ -363,20 +362,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `gatt/mtu`."
     },
     "gattDiscoverRequest": {
       "address": "bluetooth/bridge/request/gatt/discover",
-      "description": "Discover a peer's services, characteristics and descriptors.",
       "messages": {
         "HandleRequest": {
           "$ref": "#/components/messages/HandleRequest"
         }
-      }
+      },
+      "description": "Discover a peer's services, characteristics and descriptors."
     },
     "gattDiscoverResponse": {
       "address": "bluetooth/bridge/response/gatt/discover",
-      "description": "The answer to `gatt/discover`.",
       "messages": {
         "GattDiscoverResponse": {
           "$ref": "#/components/messages/GattDiscoverResponse"
@@ -384,20 +383,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `gatt/discover`."
     },
     "gattReadRequest": {
       "address": "bluetooth/bridge/request/gatt/read",
-      "description": "Read a peer's attribute.",
       "messages": {
         "GattReadRequest": {
           "$ref": "#/components/messages/GattReadRequest"
         }
-      }
+      },
+      "description": "Read a peer's attribute."
     },
     "gattReadResponse": {
       "address": "bluetooth/bridge/response/gatt/read",
-      "description": "The answer to `gatt/read`.",
       "messages": {
         "GattReadResponse": {
           "$ref": "#/components/messages/GattReadResponse"
@@ -405,20 +404,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `gatt/read`."
     },
     "gattWriteRequest": {
       "address": "bluetooth/bridge/request/gatt/write",
-      "description": "Write a peer's attribute.",
       "messages": {
         "GattWriteRequest": {
           "$ref": "#/components/messages/GattWriteRequest"
         }
-      }
+      },
+      "description": "Write a peer's attribute."
     },
     "gattWriteResponse": {
       "address": "bluetooth/bridge/response/gatt/write",
-      "description": "The answer to `gatt/write`.",
       "messages": {
         "DoneResponse": {
           "$ref": "#/components/messages/DoneResponse"
@@ -426,20 +425,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `gatt/write`."
     },
     "gattSubscribeRequest": {
       "address": "bluetooth/bridge/request/gatt/subscribe",
-      "description": "Turn a peer characteristic's notifications or indications on or off. They arrive as `notification` events.",
       "messages": {
         "GattSubscribeRequest": {
           "$ref": "#/components/messages/GattSubscribeRequest"
         }
-      }
+      },
+      "description": "Turn a peer characteristic's notifications or indications on or off. They arrive as `notification` events."
     },
     "gattSubscribeResponse": {
       "address": "bluetooth/bridge/response/gatt/subscribe",
-      "description": "The answer to `gatt/subscribe`.",
       "messages": {
         "DoneResponse": {
           "$ref": "#/components/messages/DoneResponse"
@@ -447,20 +446,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `gatt/subscribe`."
     },
     "pairRequest": {
       "address": "bluetooth/bridge/request/pair",
-      "description": "Pair with a connected peer.",
       "messages": {
         "HandleRequest": {
           "$ref": "#/components/messages/HandleRequest"
         }
-      }
+      },
+      "description": "Pair with a connected peer."
     },
     "pairResponse": {
       "address": "bluetooth/bridge/response/pair",
-      "description": "The answer to `pair`.",
       "messages": {
         "SecurityResponse": {
           "$ref": "#/components/messages/SecurityResponse"
@@ -468,20 +467,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `pair`."
     },
     "secureRequest": {
       "address": "bluetooth/bridge/request/secure",
-      "description": "Encrypt a link with a stored key, pairing when there is none.",
       "messages": {
         "HandleRequest": {
           "$ref": "#/components/messages/HandleRequest"
         }
-      }
+      },
+      "description": "Encrypt a link with a stored key, pairing when there is none."
     },
     "secureResponse": {
       "address": "bluetooth/bridge/response/secure",
-      "description": "The answer to `secure`.",
       "messages": {
         "SecurityResponse": {
           "$ref": "#/components/messages/SecurityResponse"
@@ -489,20 +488,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `secure`."
     },
     "unpairRequest": {
       "address": "bluetooth/bridge/request/unpair",
-      "description": "Forget a bond.",
       "messages": {
         "UnpairRequest": {
           "$ref": "#/components/messages/UnpairRequest"
         }
-      }
+      },
+      "description": "Forget a bond."
     },
     "unpairResponse": {
       "address": "bluetooth/bridge/response/unpair",
-      "description": "The answer to `unpair`.",
       "messages": {
         "UnpairResponse": {
           "$ref": "#/components/messages/UnpairResponse"
@@ -510,20 +509,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `unpair`."
     },
     "bondsRequest": {
       "address": "bluetooth/bridge/request/bonds",
-      "description": "The stored bonds: who, and what kind of keys. Keys are never published.",
       "messages": {
         "EmptyRequest": {
           "$ref": "#/components/messages/EmptyRequest"
         }
-      }
+      },
+      "description": "The stored bonds: who, and what kind of keys. Keys are never published."
     },
     "bondsResponse": {
       "address": "bluetooth/bridge/response/bonds",
-      "description": "The answer to `bonds`.",
       "messages": {
         "BondsResponse": {
           "$ref": "#/components/messages/BondsResponse"
@@ -531,20 +530,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `bonds`."
     },
     "advertiseStartRequest": {
       "address": "bluetooth/bridge/request/advertise/start",
-      "description": "Start an advertising set.",
       "messages": {
         "AdvertiseStartRequest": {
           "$ref": "#/components/messages/AdvertiseStartRequest"
         }
-      }
+      },
+      "description": "Start an advertising set."
     },
     "advertiseStartResponse": {
       "address": "bluetooth/bridge/response/advertise/start",
-      "description": "The answer to `advertise/start`.",
       "messages": {
         "AdvertiseStartResponse": {
           "$ref": "#/components/messages/AdvertiseStartResponse"
@@ -552,20 +551,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `advertise/start`."
     },
     "advertiseDataRequest": {
       "address": "bluetooth/bridge/request/advertise/data",
-      "description": "Change a set's data while it advertises.",
       "messages": {
         "AdvertiseDataRequest": {
           "$ref": "#/components/messages/AdvertiseDataRequest"
         }
-      }
+      },
+      "description": "Change a set's data while it advertises."
     },
     "advertiseDataResponse": {
       "address": "bluetooth/bridge/response/advertise/data",
-      "description": "The answer to `advertise/data`.",
       "messages": {
         "DoneResponse": {
           "$ref": "#/components/messages/DoneResponse"
@@ -573,20 +572,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `advertise/data`."
     },
     "advertiseStopRequest": {
       "address": "bluetooth/bridge/request/advertise/stop",
-      "description": "Stop an advertising set.",
       "messages": {
         "SetRequest": {
           "$ref": "#/components/messages/SetRequest"
         }
-      }
+      },
+      "description": "Stop an advertising set."
     },
     "advertiseStopResponse": {
       "address": "bluetooth/bridge/response/advertise/stop",
-      "description": "The answer to `advertise/stop`.",
       "messages": {
         "DoneResponse": {
           "$ref": "#/components/messages/DoneResponse"
@@ -594,20 +593,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `advertise/stop`."
     },
     "periodicStartRequest": {
       "address": "bluetooth/bridge/request/periodic/start",
-      "description": "Start periodic advertising on an extended set.",
       "messages": {
         "PeriodicStartRequest": {
           "$ref": "#/components/messages/PeriodicStartRequest"
         }
-      }
+      },
+      "description": "Start periodic advertising on an extended set."
     },
     "periodicStartResponse": {
       "address": "bluetooth/bridge/response/periodic/start",
-      "description": "The answer to `periodic/start`.",
       "messages": {
         "DoneResponse": {
           "$ref": "#/components/messages/DoneResponse"
@@ -615,20 +614,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `periodic/start`."
     },
     "periodicStopRequest": {
       "address": "bluetooth/bridge/request/periodic/stop",
-      "description": "Stop a set's periodic advertising.",
       "messages": {
         "SetRequest": {
           "$ref": "#/components/messages/SetRequest"
         }
-      }
+      },
+      "description": "Stop a set's periodic advertising."
     },
     "periodicStopResponse": {
       "address": "bluetooth/bridge/response/periodic/stop",
-      "description": "The answer to `periodic/stop`.",
       "messages": {
         "DoneResponse": {
           "$ref": "#/components/messages/DoneResponse"
@@ -636,20 +635,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `periodic/stop`."
     },
     "periodicSyncRequest": {
       "address": "bluetooth/bridge/request/periodic/sync",
-      "description": "Follow another device's periodic advertising train. Its reports arrive as `periodic_report` events.",
       "messages": {
         "PeriodicSyncRequest": {
           "$ref": "#/components/messages/PeriodicSyncRequest"
         }
-      }
+      },
+      "description": "Follow another device's periodic advertising train. Its reports arrive as `periodic_report` events."
     },
     "periodicSyncResponse": {
       "address": "bluetooth/bridge/response/periodic/sync",
-      "description": "The answer to `periodic/sync`.",
       "messages": {
         "PeriodicSyncResponse": {
           "$ref": "#/components/messages/PeriodicSyncResponse"
@@ -657,20 +656,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `periodic/sync`."
     },
     "periodicTerminateRequest": {
       "address": "bluetooth/bridge/request/periodic/terminate",
-      "description": "Stop following a periodic advertising train.",
       "messages": {
         "PeriodicTerminateRequest": {
           "$ref": "#/components/messages/PeriodicTerminateRequest"
         }
-      }
+      },
+      "description": "Stop following a periodic advertising train."
     },
     "periodicTerminateResponse": {
       "address": "bluetooth/bridge/response/periodic/terminate",
-      "description": "The answer to `periodic/terminate`.",
       "messages": {
         "DoneResponse": {
           "$ref": "#/components/messages/DoneResponse"
@@ -678,20 +677,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `periodic/terminate`."
     },
     "serverAddRequest": {
       "address": "bluetooth/bridge/request/server/add",
-      "description": "Add a service to the bridge's GATT server.",
       "messages": {
         "ServerAddRequest": {
           "$ref": "#/components/messages/ServerAddRequest"
         }
-      }
+      },
+      "description": "Add a service to the bridge's GATT server."
     },
     "serverAddResponse": {
       "address": "bluetooth/bridge/response/server/add",
-      "description": "The answer to `server/add`.",
       "messages": {
         "ServerAddResponse": {
           "$ref": "#/components/messages/ServerAddResponse"
@@ -699,20 +698,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `server/add`."
     },
     "serverSetRequest": {
       "address": "bluetooth/bridge/request/server/set",
-      "description": "Set a value in the bridge's GATT server, and optionally notify its subscribers.",
       "messages": {
         "ServerSetRequest": {
           "$ref": "#/components/messages/ServerSetRequest"
         }
-      }
+      },
+      "description": "Set a value in the bridge's GATT server, and optionally notify its subscribers."
     },
     "serverSetResponse": {
       "address": "bluetooth/bridge/response/server/set",
-      "description": "The answer to `server/set`.",
       "messages": {
         "ServerSetResponse": {
           "$ref": "#/components/messages/ServerSetResponse"
@@ -720,20 +719,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `server/set`."
     },
     "serverGetRequest": {
       "address": "bluetooth/bridge/request/server/get",
-      "description": "Read a value from the bridge's GATT server.",
       "messages": {
         "ServerGetRequest": {
           "$ref": "#/components/messages/ServerGetRequest"
         }
-      }
+      },
+      "description": "Read a value from the bridge's GATT server."
     },
     "serverGetResponse": {
       "address": "bluetooth/bridge/response/server/get",
-      "description": "The answer to `server/get`.",
       "messages": {
         "ServerGetResponse": {
           "$ref": "#/components/messages/ServerGetResponse"
@@ -741,20 +740,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `server/get`."
     },
     "meshNetworkRequest": {
       "address": "bluetooth/bridge/request/mesh/network",
-      "description": "The mesh network: the bridge's address, the IV index and the nodes it provisioned. Mesh requests need `mesh.enabled`.",
       "messages": {
         "EmptyRequest": {
           "$ref": "#/components/messages/EmptyRequest"
         }
-      }
+      },
+      "description": "The mesh network: the bridge's address, the IV index and the nodes it provisioned. Mesh requests need `mesh.enabled`."
     },
     "meshNetworkResponse": {
       "address": "bluetooth/bridge/response/mesh/network",
-      "description": "The answer to `mesh/network`.",
       "messages": {
         "MeshNetworkResponse": {
           "$ref": "#/components/messages/MeshNetworkResponse"
@@ -762,20 +761,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `mesh/network`."
     },
     "meshUnprovisionedRequest": {
       "address": "bluetooth/bridge/request/mesh/unprovisioned",
-      "description": "The unprovisioned devices whose beacons were heard, newest first.",
       "messages": {
         "EmptyRequest": {
           "$ref": "#/components/messages/EmptyRequest"
         }
-      }
+      },
+      "description": "The unprovisioned devices whose beacons were heard, newest first."
     },
     "meshUnprovisionedResponse": {
       "address": "bluetooth/bridge/response/mesh/unprovisioned",
-      "description": "The answer to `mesh/unprovisioned`.",
       "messages": {
         "MeshUnprovisionedResponse": {
           "$ref": "#/components/messages/MeshUnprovisionedResponse"
@@ -783,20 +782,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `mesh/unprovisioned`."
     },
     "meshProvisionRequest": {
       "address": "bluetooth/bridge/request/mesh/provision",
-      "description": "Provision a device into the network. Waits up to two minutes.",
       "messages": {
         "MeshProvisionRequest": {
           "$ref": "#/components/messages/MeshProvisionRequest"
         }
-      }
+      },
+      "description": "Provision a device into the network. Waits up to two minutes."
     },
     "meshProvisionResponse": {
       "address": "bluetooth/bridge/response/mesh/provision",
-      "description": "The answer to `mesh/provision`.",
       "messages": {
         "MeshProvisionResponse": {
           "$ref": "#/components/messages/MeshProvisionResponse"
@@ -804,20 +803,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `mesh/provision`."
     },
     "meshConfigureRequest": {
       "address": "bluetooth/bridge/request/mesh/configure",
-      "description": "Give a node the application key, bind its models and read its Composition Data. Waits up to a minute.",
       "messages": {
         "MeshConfigureRequest": {
           "$ref": "#/components/messages/MeshConfigureRequest"
         }
-      }
+      },
+      "description": "Give a node the application key, bind its models and read its Composition Data. Waits up to a minute."
     },
     "meshConfigureResponse": {
       "address": "bluetooth/bridge/response/mesh/configure",
-      "description": "The answer to `mesh/configure`.",
       "messages": {
         "MeshConfigureResponse": {
           "$ref": "#/components/messages/MeshConfigureResponse"
@@ -825,20 +824,20 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `mesh/configure`."
     },
     "meshOnoffRequest": {
       "address": "bluetooth/bridge/request/mesh/onoff",
-      "description": "Switch a node's Generic OnOff server. Waits up to 30 seconds for its status.",
       "messages": {
         "MeshOnOffRequest": {
           "$ref": "#/components/messages/MeshOnOffRequest"
         }
-      }
+      },
+      "description": "Switch a node's Generic OnOff server. Waits up to 30 seconds for its status."
     },
     "meshOnoffResponse": {
       "address": "bluetooth/bridge/response/mesh/onoff",
-      "description": "The answer to `mesh/onoff`.",
       "messages": {
         "MeshOnOffResponse": {
           "$ref": "#/components/messages/MeshOnOffResponse"
@@ -846,11 +845,11 @@
         "ErrorResponse": {
           "$ref": "#/components/messages/ErrorResponse"
         }
-      }
+      },
+      "description": "The answer to `mesh/onoff`."
     },
     "homeAssistantDiscovery": {
       "address": "homeassistant/{component}/{node_id}/{object_id}/config",
-      "description": "Home Assistant MQTT discovery: one retained config per reading of a device, sent the first time the bridge hears the reading and again when Home Assistant comes online, and one for the bridge's own connection state. Only with `homeassistant.enabled`.",
       "messages": {
         "DiscoveryConfig": {
           "$ref": "#/components/messages/DiscoveryConfig"
@@ -878,16 +877,17 @@
             "connection_state"
           ]
         }
-      }
+      },
+      "description": "Home Assistant MQTT discovery: one retained config per reading of a device, sent the first time the bridge hears the reading and again when Home Assistant comes online, and one for the bridge's own connection state. Only with `homeassistant.enabled`."
     },
     "homeAssistantStatus": {
       "address": "homeassistant/status",
-      "description": "Home Assistant's birth and last will (`homeassistant.status_topic`). When it says `online`, the bridge publishes discovery again.",
       "messages": {
         "HomeAssistantStatus": {
           "$ref": "#/components/messages/HomeAssistantStatus"
         }
-      }
+      },
+      "description": "Home Assistant's birth and last will (`homeassistant.status_topic`). When it says `online`, the bridge publishes discovery again."
     }
   },
   "operations": {
@@ -897,7 +897,6 @@
         "$ref": "#/channels/bridgeState"
       },
       "summary": "The bridge is online or offline",
-      "description": "Published `online` on connecting and `offline` on stopping.",
       "messages": [
         {
           "$ref": "#/channels/bridgeState/messages/BridgeState"
@@ -908,7 +907,8 @@
           "qos": 1,
           "retain": true
         }
-      }
+      },
+      "description": "Published `online` on connecting and `offline` on stopping."
     },
     "publishBridgeInfo": {
       "action": "send",
@@ -916,7 +916,6 @@
         "$ref": "#/channels/bridgeInfo"
       },
       "summary": "The bridge's version and its controller",
-      "description": "Published on connecting.",
       "messages": [
         {
           "$ref": "#/channels/bridgeInfo/messages/BridgeInfo"
@@ -927,7 +926,8 @@
           "qos": 1,
           "retain": true
         }
-      }
+      },
+      "description": "Published on connecting."
     },
     "publishBridgeEvent": {
       "action": "send",
@@ -935,7 +935,6 @@
         "$ref": "#/channels/bridgeEvent"
       },
       "summary": "Something happened on the radio",
-      "description": "Published as each event happens.",
       "messages": [
         {
           "$ref": "#/channels/bridgeEvent/messages/Connected"
@@ -979,7 +978,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "Published as each event happens."
     },
     "publishMeshEvent": {
       "action": "send",
@@ -987,7 +987,6 @@
         "$ref": "#/channels/meshEvent"
       },
       "summary": "Something happened in the mesh",
-      "description": "Published as each event happens.",
       "messages": [
         {
           "$ref": "#/channels/meshEvent/messages/Unprovisioned"
@@ -1001,7 +1000,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "Published as each event happens."
     },
     "publishScanReport": {
       "action": "send",
@@ -1009,7 +1009,6 @@
         "$ref": "#/channels/scanReport"
       },
       "summary": "An advertisement, parsed and decoded",
-      "description": "Published for each advertisement that passes `scan.min_rssi` and `scan.allow`.",
       "messages": [
         {
           "$ref": "#/channels/scanReport/messages/ScanReport"
@@ -1020,7 +1019,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "Published for each advertisement that passes `scan.min_rssi` and `scan.allow`."
     },
     "publishDeviceState": {
       "action": "send",
@@ -1028,7 +1028,6 @@
         "$ref": "#/channels/deviceState"
       },
       "summary": "A device's readings",
-      "description": "Published after each advertisement with readings.",
       "messages": [
         {
           "$ref": "#/channels/deviceState/messages/DeviceState"
@@ -1039,7 +1038,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "Published after each advertisement with readings."
     },
     "publishDiscovery": {
       "action": "send",
@@ -1047,7 +1047,6 @@
         "$ref": "#/channels/homeAssistantDiscovery"
       },
       "summary": "A Home Assistant entity",
-      "description": "Published per entity: the bridge's own at QoS 1, a device's at QoS 0.",
       "messages": [
         {
           "$ref": "#/channels/homeAssistantDiscovery/messages/DiscoveryConfig"
@@ -1058,7 +1057,8 @@
           "qos": 0,
           "retain": true
         }
-      }
+      },
+      "description": "Published per entity: the bridge's own at QoS 1, a device's at QoS 0."
     },
     "receiveHomeAssistantStatus": {
       "action": "receive",
@@ -1066,7 +1066,6 @@
         "$ref": "#/channels/homeAssistantStatus"
       },
       "summary": "Home Assistant started or stopped",
-      "description": "Read only with `homeassistant.enabled`.",
       "messages": [
         {
           "$ref": "#/channels/homeAssistantStatus/messages/HomeAssistantStatus"
@@ -1076,7 +1075,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Read only with `homeassistant.enabled`."
     },
     "receiveInfo": {
       "action": "receive",
@@ -1084,7 +1084,6 @@
         "$ref": "#/channels/infoRequest"
       },
       "summary": "Ask for the controller",
-      "description": "Answered on `bluetooth/bridge/response/info`.",
       "messages": [
         {
           "$ref": "#/channels/infoRequest/messages/EmptyRequest"
@@ -1094,7 +1093,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/info`."
     },
     "sendInfo": {
       "action": "send",
@@ -1102,7 +1102,6 @@
         "$ref": "#/channels/infoResponse"
       },
       "summary": "The controller",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/infoResponse/messages/InfoResponse"
@@ -1116,7 +1115,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveScanStart": {
       "action": "receive",
@@ -1124,7 +1124,6 @@
         "$ref": "#/channels/scanStartRequest"
       },
       "summary": "Start scanning",
-      "description": "Answered on `bluetooth/bridge/response/scan/start`.",
       "messages": [
         {
           "$ref": "#/channels/scanStartRequest/messages/ScanStartRequest"
@@ -1134,7 +1133,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/scan/start`."
     },
     "sendScanStart": {
       "action": "send",
@@ -1142,7 +1142,6 @@
         "$ref": "#/channels/scanStartResponse"
       },
       "summary": "Scanning started",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/scanStartResponse/messages/DoneResponse"
@@ -1156,7 +1155,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveScanStop": {
       "action": "receive",
@@ -1164,7 +1164,6 @@
         "$ref": "#/channels/scanStopRequest"
       },
       "summary": "Stop scanning",
-      "description": "Answered on `bluetooth/bridge/response/scan/stop`.",
       "messages": [
         {
           "$ref": "#/channels/scanStopRequest/messages/EmptyRequest"
@@ -1174,7 +1173,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/scan/stop`."
     },
     "sendScanStop": {
       "action": "send",
@@ -1182,7 +1182,6 @@
         "$ref": "#/channels/scanStopResponse"
       },
       "summary": "Scanning stopped",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/scanStopResponse/messages/DoneResponse"
@@ -1196,7 +1195,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveConnect": {
       "action": "receive",
@@ -1204,7 +1204,6 @@
         "$ref": "#/channels/connectRequest"
       },
       "summary": "Connect to a device",
-      "description": "Answered on `bluetooth/bridge/response/connect`.",
       "messages": [
         {
           "$ref": "#/channels/connectRequest/messages/ConnectRequest"
@@ -1214,7 +1213,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/connect`."
     },
     "sendConnect": {
       "action": "send",
@@ -1222,7 +1222,6 @@
         "$ref": "#/channels/connectResponse"
       },
       "summary": "The device is connected",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/connectResponse/messages/ConnectResponse"
@@ -1236,7 +1235,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveDisconnect": {
       "action": "receive",
@@ -1244,7 +1244,6 @@
         "$ref": "#/channels/disconnectRequest"
       },
       "summary": "Close a connection",
-      "description": "Answered on `bluetooth/bridge/response/disconnect`.",
       "messages": [
         {
           "$ref": "#/channels/disconnectRequest/messages/HandleRequest"
@@ -1254,7 +1253,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/disconnect`."
     },
     "sendDisconnect": {
       "action": "send",
@@ -1262,7 +1262,6 @@
         "$ref": "#/channels/disconnectResponse"
       },
       "summary": "The connection is closed",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/disconnectResponse/messages/DoneResponse"
@@ -1276,7 +1275,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveConnections": {
       "action": "receive",
@@ -1284,7 +1284,6 @@
         "$ref": "#/channels/connectionsRequest"
       },
       "summary": "List the connections",
-      "description": "Answered on `bluetooth/bridge/response/connections`.",
       "messages": [
         {
           "$ref": "#/channels/connectionsRequest/messages/EmptyRequest"
@@ -1294,7 +1293,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/connections`."
     },
     "sendConnections": {
       "action": "send",
@@ -1302,7 +1302,6 @@
         "$ref": "#/channels/connectionsResponse"
       },
       "summary": "The open connections",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/connectionsResponse/messages/ConnectionsResponse"
@@ -1316,7 +1315,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveConnectionParams": {
       "action": "receive",
@@ -1324,7 +1324,6 @@
         "$ref": "#/channels/connectionParamsRequest"
       },
       "summary": "Change a connection's parameters",
-      "description": "Answered on `bluetooth/bridge/response/connection/params`.",
       "messages": [
         {
           "$ref": "#/channels/connectionParamsRequest/messages/ConnectionParamsRequest"
@@ -1334,7 +1333,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/connection/params`."
     },
     "sendConnectionParams": {
       "action": "send",
@@ -1342,7 +1342,6 @@
         "$ref": "#/channels/connectionParamsResponse"
       },
       "summary": "The parameters now in use",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/connectionParamsResponse/messages/ConnectionParamsResponse"
@@ -1356,7 +1355,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveConnectionPhy": {
       "action": "receive",
@@ -1364,7 +1364,6 @@
         "$ref": "#/channels/connectionPhyRequest"
       },
       "summary": "Change a connection's PHYs",
-      "description": "Answered on `bluetooth/bridge/response/connection/phy`.",
       "messages": [
         {
           "$ref": "#/channels/connectionPhyRequest/messages/ConnectionPhyRequest"
@@ -1374,7 +1373,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/connection/phy`."
     },
     "sendConnectionPhy": {
       "action": "send",
@@ -1382,7 +1382,6 @@
         "$ref": "#/channels/connectionPhyResponse"
       },
       "summary": "The PHYs now in use",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/connectionPhyResponse/messages/ConnectionPhyResponse"
@@ -1396,7 +1395,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveConnectionDataLength": {
       "action": "receive",
@@ -1404,7 +1404,6 @@
         "$ref": "#/channels/connectionDataLengthRequest"
       },
       "summary": "Change a connection's data length",
-      "description": "Answered on `bluetooth/bridge/response/connection/data_length`.",
       "messages": [
         {
           "$ref": "#/channels/connectionDataLengthRequest/messages/ConnectionDataLengthRequest"
@@ -1414,7 +1413,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/connection/data_length`."
     },
     "sendConnectionDataLength": {
       "action": "send",
@@ -1422,7 +1422,6 @@
         "$ref": "#/channels/connectionDataLengthResponse"
       },
       "summary": "The data length is asked for",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/connectionDataLengthResponse/messages/DoneResponse"
@@ -1436,7 +1435,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveConnectionRssi": {
       "action": "receive",
@@ -1444,7 +1444,6 @@
         "$ref": "#/channels/connectionRssiRequest"
       },
       "summary": "Read a connection's signal strength",
-      "description": "Answered on `bluetooth/bridge/response/connection/rssi`.",
       "messages": [
         {
           "$ref": "#/channels/connectionRssiRequest/messages/HandleRequest"
@@ -1454,7 +1453,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/connection/rssi`."
     },
     "sendConnectionRssi": {
       "action": "send",
@@ -1462,7 +1462,6 @@
         "$ref": "#/channels/connectionRssiResponse"
       },
       "summary": "The connection's signal strength",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/connectionRssiResponse/messages/ConnectionRssiResponse"
@@ -1476,7 +1475,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveGattMtu": {
       "action": "receive",
@@ -1484,7 +1484,6 @@
         "$ref": "#/channels/gattMtuRequest"
       },
       "summary": "Exchange the ATT MTU",
-      "description": "Answered on `bluetooth/bridge/response/gatt/mtu`.",
       "messages": [
         {
           "$ref": "#/channels/gattMtuRequest/messages/GattMtuRequest"
@@ -1494,7 +1493,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/gatt/mtu`."
     },
     "sendGattMtu": {
       "action": "send",
@@ -1502,7 +1502,6 @@
         "$ref": "#/channels/gattMtuResponse"
       },
       "summary": "The ATT MTU now in use",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/gattMtuResponse/messages/GattMtuResponse"
@@ -1516,7 +1515,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveGattDiscover": {
       "action": "receive",
@@ -1524,7 +1524,6 @@
         "$ref": "#/channels/gattDiscoverRequest"
       },
       "summary": "Discover a peer's GATT database",
-      "description": "Answered on `bluetooth/bridge/response/gatt/discover`.",
       "messages": [
         {
           "$ref": "#/channels/gattDiscoverRequest/messages/HandleRequest"
@@ -1534,7 +1533,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/gatt/discover`."
     },
     "sendGattDiscover": {
       "action": "send",
@@ -1542,7 +1542,6 @@
         "$ref": "#/channels/gattDiscoverResponse"
       },
       "summary": "The peer's services",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/gattDiscoverResponse/messages/GattDiscoverResponse"
@@ -1556,7 +1555,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveGattRead": {
       "action": "receive",
@@ -1564,7 +1564,6 @@
         "$ref": "#/channels/gattReadRequest"
       },
       "summary": "Read an attribute",
-      "description": "Answered on `bluetooth/bridge/response/gatt/read`.",
       "messages": [
         {
           "$ref": "#/channels/gattReadRequest/messages/GattReadRequest"
@@ -1574,7 +1573,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/gatt/read`."
     },
     "sendGattRead": {
       "action": "send",
@@ -1582,7 +1582,6 @@
         "$ref": "#/channels/gattReadResponse"
       },
       "summary": "The attribute's value",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/gattReadResponse/messages/GattReadResponse"
@@ -1596,7 +1595,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveGattWrite": {
       "action": "receive",
@@ -1604,7 +1604,6 @@
         "$ref": "#/channels/gattWriteRequest"
       },
       "summary": "Write an attribute",
-      "description": "Answered on `bluetooth/bridge/response/gatt/write`.",
       "messages": [
         {
           "$ref": "#/channels/gattWriteRequest/messages/GattWriteRequest"
@@ -1614,7 +1613,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/gatt/write`."
     },
     "sendGattWrite": {
       "action": "send",
@@ -1622,7 +1622,6 @@
         "$ref": "#/channels/gattWriteResponse"
       },
       "summary": "The attribute is written",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/gattWriteResponse/messages/DoneResponse"
@@ -1636,7 +1635,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveGattSubscribe": {
       "action": "receive",
@@ -1644,7 +1644,6 @@
         "$ref": "#/channels/gattSubscribeRequest"
       },
       "summary": "Subscribe to a characteristic",
-      "description": "Answered on `bluetooth/bridge/response/gatt/subscribe`.",
       "messages": [
         {
           "$ref": "#/channels/gattSubscribeRequest/messages/GattSubscribeRequest"
@@ -1654,7 +1653,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/gatt/subscribe`."
     },
     "sendGattSubscribe": {
       "action": "send",
@@ -1662,7 +1662,6 @@
         "$ref": "#/channels/gattSubscribeResponse"
       },
       "summary": "The subscription is set",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/gattSubscribeResponse/messages/DoneResponse"
@@ -1676,7 +1675,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receivePair": {
       "action": "receive",
@@ -1684,7 +1684,6 @@
         "$ref": "#/channels/pairRequest"
       },
       "summary": "Pair with a peer",
-      "description": "Answered on `bluetooth/bridge/response/pair`.",
       "messages": [
         {
           "$ref": "#/channels/pairRequest/messages/HandleRequest"
@@ -1694,7 +1693,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/pair`."
     },
     "sendPair": {
       "action": "send",
@@ -1702,7 +1702,6 @@
         "$ref": "#/channels/pairResponse"
       },
       "summary": "The link's security after pairing",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/pairResponse/messages/SecurityResponse"
@@ -1716,7 +1715,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveSecure": {
       "action": "receive",
@@ -1724,7 +1724,6 @@
         "$ref": "#/channels/secureRequest"
       },
       "summary": "Encrypt a link",
-      "description": "Answered on `bluetooth/bridge/response/secure`.",
       "messages": [
         {
           "$ref": "#/channels/secureRequest/messages/HandleRequest"
@@ -1734,7 +1733,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/secure`."
     },
     "sendSecure": {
       "action": "send",
@@ -1742,7 +1742,6 @@
         "$ref": "#/channels/secureResponse"
       },
       "summary": "The link's security",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/secureResponse/messages/SecurityResponse"
@@ -1756,7 +1755,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveUnpair": {
       "action": "receive",
@@ -1764,7 +1764,6 @@
         "$ref": "#/channels/unpairRequest"
       },
       "summary": "Forget a bond",
-      "description": "Answered on `bluetooth/bridge/response/unpair`.",
       "messages": [
         {
           "$ref": "#/channels/unpairRequest/messages/UnpairRequest"
@@ -1774,7 +1773,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/unpair`."
     },
     "sendUnpair": {
       "action": "send",
@@ -1782,7 +1782,6 @@
         "$ref": "#/channels/unpairResponse"
       },
       "summary": "The bond is forgotten",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/unpairResponse/messages/UnpairResponse"
@@ -1796,7 +1795,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveBonds": {
       "action": "receive",
@@ -1804,7 +1804,6 @@
         "$ref": "#/channels/bondsRequest"
       },
       "summary": "List the bonds",
-      "description": "Answered on `bluetooth/bridge/response/bonds`.",
       "messages": [
         {
           "$ref": "#/channels/bondsRequest/messages/EmptyRequest"
@@ -1814,7 +1813,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/bonds`."
     },
     "sendBonds": {
       "action": "send",
@@ -1822,7 +1822,6 @@
         "$ref": "#/channels/bondsResponse"
       },
       "summary": "The stored bonds",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/bondsResponse/messages/BondsResponse"
@@ -1836,7 +1835,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveAdvertiseStart": {
       "action": "receive",
@@ -1844,7 +1844,6 @@
         "$ref": "#/channels/advertiseStartRequest"
       },
       "summary": "Start advertising",
-      "description": "Answered on `bluetooth/bridge/response/advertise/start`.",
       "messages": [
         {
           "$ref": "#/channels/advertiseStartRequest/messages/AdvertiseStartRequest"
@@ -1854,7 +1853,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/advertise/start`."
     },
     "sendAdvertiseStart": {
       "action": "send",
@@ -1862,7 +1862,6 @@
         "$ref": "#/channels/advertiseStartResponse"
       },
       "summary": "The advertising set started",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/advertiseStartResponse/messages/AdvertiseStartResponse"
@@ -1876,7 +1875,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveAdvertiseData": {
       "action": "receive",
@@ -1884,7 +1884,6 @@
         "$ref": "#/channels/advertiseDataRequest"
       },
       "summary": "Change a set's advertising data",
-      "description": "Answered on `bluetooth/bridge/response/advertise/data`.",
       "messages": [
         {
           "$ref": "#/channels/advertiseDataRequest/messages/AdvertiseDataRequest"
@@ -1894,7 +1893,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/advertise/data`."
     },
     "sendAdvertiseData": {
       "action": "send",
@@ -1902,7 +1902,6 @@
         "$ref": "#/channels/advertiseDataResponse"
       },
       "summary": "The set's data changed",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/advertiseDataResponse/messages/DoneResponse"
@@ -1916,7 +1915,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveAdvertiseStop": {
       "action": "receive",
@@ -1924,7 +1924,6 @@
         "$ref": "#/channels/advertiseStopRequest"
       },
       "summary": "Stop advertising",
-      "description": "Answered on `bluetooth/bridge/response/advertise/stop`.",
       "messages": [
         {
           "$ref": "#/channels/advertiseStopRequest/messages/SetRequest"
@@ -1934,7 +1933,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/advertise/stop`."
     },
     "sendAdvertiseStop": {
       "action": "send",
@@ -1942,7 +1942,6 @@
         "$ref": "#/channels/advertiseStopResponse"
       },
       "summary": "The set stopped",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/advertiseStopResponse/messages/DoneResponse"
@@ -1956,7 +1955,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receivePeriodicStart": {
       "action": "receive",
@@ -1964,7 +1964,6 @@
         "$ref": "#/channels/periodicStartRequest"
       },
       "summary": "Start periodic advertising",
-      "description": "Answered on `bluetooth/bridge/response/periodic/start`.",
       "messages": [
         {
           "$ref": "#/channels/periodicStartRequest/messages/PeriodicStartRequest"
@@ -1974,7 +1973,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/periodic/start`."
     },
     "sendPeriodicStart": {
       "action": "send",
@@ -1982,7 +1982,6 @@
         "$ref": "#/channels/periodicStartResponse"
       },
       "summary": "Periodic advertising started",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/periodicStartResponse/messages/DoneResponse"
@@ -1996,7 +1995,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receivePeriodicStop": {
       "action": "receive",
@@ -2004,7 +2004,6 @@
         "$ref": "#/channels/periodicStopRequest"
       },
       "summary": "Stop periodic advertising",
-      "description": "Answered on `bluetooth/bridge/response/periodic/stop`.",
       "messages": [
         {
           "$ref": "#/channels/periodicStopRequest/messages/SetRequest"
@@ -2014,7 +2013,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/periodic/stop`."
     },
     "sendPeriodicStop": {
       "action": "send",
@@ -2022,7 +2022,6 @@
         "$ref": "#/channels/periodicStopResponse"
       },
       "summary": "Periodic advertising stopped",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/periodicStopResponse/messages/DoneResponse"
@@ -2036,7 +2035,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receivePeriodicSync": {
       "action": "receive",
@@ -2044,7 +2044,6 @@
         "$ref": "#/channels/periodicSyncRequest"
       },
       "summary": "Follow a periodic advertising train",
-      "description": "Answered on `bluetooth/bridge/response/periodic/sync`.",
       "messages": [
         {
           "$ref": "#/channels/periodicSyncRequest/messages/PeriodicSyncRequest"
@@ -2054,7 +2053,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/periodic/sync`."
     },
     "sendPeriodicSync": {
       "action": "send",
@@ -2062,7 +2062,6 @@
         "$ref": "#/channels/periodicSyncResponse"
       },
       "summary": "The train is followed",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/periodicSyncResponse/messages/PeriodicSyncResponse"
@@ -2076,7 +2075,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receivePeriodicTerminate": {
       "action": "receive",
@@ -2084,7 +2084,6 @@
         "$ref": "#/channels/periodicTerminateRequest"
       },
       "summary": "Stop following a train",
-      "description": "Answered on `bluetooth/bridge/response/periodic/terminate`.",
       "messages": [
         {
           "$ref": "#/channels/periodicTerminateRequest/messages/PeriodicTerminateRequest"
@@ -2094,7 +2093,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/periodic/terminate`."
     },
     "sendPeriodicTerminate": {
       "action": "send",
@@ -2102,7 +2102,6 @@
         "$ref": "#/channels/periodicTerminateResponse"
       },
       "summary": "The train is no longer followed",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/periodicTerminateResponse/messages/DoneResponse"
@@ -2116,7 +2115,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveServerAdd": {
       "action": "receive",
@@ -2124,7 +2124,6 @@
         "$ref": "#/channels/serverAddRequest"
       },
       "summary": "Add a GATT service",
-      "description": "Answered on `bluetooth/bridge/response/server/add`.",
       "messages": [
         {
           "$ref": "#/channels/serverAddRequest/messages/ServerAddRequest"
@@ -2134,7 +2133,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/server/add`."
     },
     "sendServerAdd": {
       "action": "send",
@@ -2142,7 +2142,6 @@
         "$ref": "#/channels/serverAddResponse"
       },
       "summary": "The service's handles",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/serverAddResponse/messages/ServerAddResponse"
@@ -2156,7 +2155,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveServerSet": {
       "action": "receive",
@@ -2164,7 +2164,6 @@
         "$ref": "#/channels/serverSetRequest"
       },
       "summary": "Set a characteristic's value",
-      "description": "Answered on `bluetooth/bridge/response/server/set`.",
       "messages": [
         {
           "$ref": "#/channels/serverSetRequest/messages/ServerSetRequest"
@@ -2174,7 +2173,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/server/set`."
     },
     "sendServerSet": {
       "action": "send",
@@ -2182,7 +2182,6 @@
         "$ref": "#/channels/serverSetResponse"
       },
       "summary": "The value is set",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/serverSetResponse/messages/ServerSetResponse"
@@ -2196,7 +2195,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveServerGet": {
       "action": "receive",
@@ -2204,7 +2204,6 @@
         "$ref": "#/channels/serverGetRequest"
       },
       "summary": "Read a characteristic's value",
-      "description": "Answered on `bluetooth/bridge/response/server/get`.",
       "messages": [
         {
           "$ref": "#/channels/serverGetRequest/messages/ServerGetRequest"
@@ -2214,7 +2213,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/server/get`."
     },
     "sendServerGet": {
       "action": "send",
@@ -2222,7 +2222,6 @@
         "$ref": "#/channels/serverGetResponse"
       },
       "summary": "The value",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/serverGetResponse/messages/ServerGetResponse"
@@ -2236,7 +2235,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveMeshNetwork": {
       "action": "receive",
@@ -2244,7 +2244,6 @@
         "$ref": "#/channels/meshNetworkRequest"
       },
       "summary": "Show the mesh network",
-      "description": "Answered on `bluetooth/bridge/response/mesh/network`.",
       "messages": [
         {
           "$ref": "#/channels/meshNetworkRequest/messages/EmptyRequest"
@@ -2254,7 +2253,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/mesh/network`."
     },
     "sendMeshNetwork": {
       "action": "send",
@@ -2262,7 +2262,6 @@
         "$ref": "#/channels/meshNetworkResponse"
       },
       "summary": "The mesh network",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/meshNetworkResponse/messages/MeshNetworkResponse"
@@ -2276,7 +2275,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveMeshUnprovisioned": {
       "action": "receive",
@@ -2284,7 +2284,6 @@
         "$ref": "#/channels/meshUnprovisionedRequest"
       },
       "summary": "List unprovisioned devices",
-      "description": "Answered on `bluetooth/bridge/response/mesh/unprovisioned`.",
       "messages": [
         {
           "$ref": "#/channels/meshUnprovisionedRequest/messages/EmptyRequest"
@@ -2294,7 +2293,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/mesh/unprovisioned`."
     },
     "sendMeshUnprovisioned": {
       "action": "send",
@@ -2302,7 +2302,6 @@
         "$ref": "#/channels/meshUnprovisionedResponse"
       },
       "summary": "The unprovisioned devices heard",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/meshUnprovisionedResponse/messages/MeshUnprovisionedResponse"
@@ -2316,7 +2315,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveMeshProvision": {
       "action": "receive",
@@ -2324,7 +2324,6 @@
         "$ref": "#/channels/meshProvisionRequest"
       },
       "summary": "Provision a device",
-      "description": "Answered on `bluetooth/bridge/response/mesh/provision`.",
       "messages": [
         {
           "$ref": "#/channels/meshProvisionRequest/messages/MeshProvisionRequest"
@@ -2334,7 +2333,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/mesh/provision`."
     },
     "sendMeshProvision": {
       "action": "send",
@@ -2342,7 +2342,6 @@
         "$ref": "#/channels/meshProvisionResponse"
       },
       "summary": "The device is a node",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/meshProvisionResponse/messages/MeshProvisionResponse"
@@ -2356,7 +2355,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveMeshConfigure": {
       "action": "receive",
@@ -2364,7 +2364,6 @@
         "$ref": "#/channels/meshConfigureRequest"
       },
       "summary": "Configure a node",
-      "description": "Answered on `bluetooth/bridge/response/mesh/configure`.",
       "messages": [
         {
           "$ref": "#/channels/meshConfigureRequest/messages/MeshConfigureRequest"
@@ -2374,7 +2373,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/mesh/configure`."
     },
     "sendMeshConfigure": {
       "action": "send",
@@ -2382,7 +2382,6 @@
         "$ref": "#/channels/meshConfigureResponse"
       },
       "summary": "The node's composition",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/meshConfigureResponse/messages/MeshConfigureResponse"
@@ -2396,7 +2395,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     },
     "receiveMeshOnoff": {
       "action": "receive",
@@ -2404,7 +2404,6 @@
         "$ref": "#/channels/meshOnoffRequest"
       },
       "summary": "Switch a node on or off",
-      "description": "Answered on `bluetooth/bridge/response/mesh/onoff`.",
       "messages": [
         {
           "$ref": "#/channels/meshOnoffRequest/messages/MeshOnOffRequest"
@@ -2414,7 +2413,8 @@
         "mqtt": {
           "qos": 1
         }
-      }
+      },
+      "description": "Answered on `bluetooth/bridge/response/mesh/onoff`."
     },
     "sendMeshOnoff": {
       "action": "send",
@@ -2422,7 +2422,6 @@
         "$ref": "#/channels/meshOnoffResponse"
       },
       "summary": "The node's state",
-      "description": "The result, or the error when the request could not be read or done.",
       "messages": [
         {
           "$ref": "#/channels/meshOnoffResponse/messages/MeshOnOffResponse"
@@ -2436,7 +2435,8 @@
           "qos": 0,
           "retain": false
         }
-      }
+      },
+      "description": "The result, or the error when the request could not be read or done."
     }
   },
   "components": {
@@ -2450,6 +2450,7 @@
           "type": "object",
           "properties": {
             "state": {
+              "description": "`online` while the bridge runs, `offline` once it stops or its\nconnection drops.",
               "$ref": "#/components/schemas/Availability"
             }
           },
@@ -2474,9 +2475,11 @@
               "description": "The bridge's version."
             },
             "address": {
+              "description": "The address the bridge advertises and connects from.",
               "$ref": "#/components/schemas/Address"
             },
             "controller": {
+              "description": "The controller's versions, buffers and feature masks.",
               "$ref": "#/components/schemas/Capabilities"
             },
             "manufacturer_name": {
@@ -2537,12 +2540,15 @@
               "maximum": 65535
             },
             "address": {
+              "description": "The peer's address as connected.",
               "$ref": "#/components/schemas/Address"
             },
             "identity": {
+              "description": "The peer's identity address (its address unless resolved).",
               "$ref": "#/components/schemas/Address"
             },
             "role": {
+              "description": "The bridge's role.",
               "$ref": "#/components/schemas/Role"
             }
           },
@@ -2576,6 +2582,7 @@
               "maximum": 65535
             },
             "address": {
+              "description": "The peer, as connected.",
               "$ref": "#/components/schemas/Address"
             },
             "reason": {
@@ -2620,6 +2627,7 @@
               "maximum": 65535
             },
             "identity": {
+              "description": "The peer's identity address.",
               "$ref": "#/components/schemas/Address"
             },
             "bonded": {
@@ -2627,6 +2635,7 @@
               "description": "The keys were stored."
             },
             "security": {
+              "description": "The link's security now.",
               "$ref": "#/components/schemas/Security"
             },
             "level": {
@@ -2855,9 +2864,11 @@
               "const": "periodic_report"
             },
             "report": {
+              "description": "The report.",
               "$ref": "#/components/schemas/PeriodicReport"
             },
             "advertisement": {
+              "description": "Its data, parsed.",
               "$ref": "#/components/schemas/Advertisement"
             }
           },
@@ -2953,6 +2964,7 @@
               "maximum": 255
             },
             "scanner": {
+              "description": "Who asked.",
               "$ref": "#/components/schemas/Address"
             }
           },
@@ -3050,6 +3062,7 @@
           "type": "object",
           "properties": {
             "address": {
+              "description": "The address it was sent from.",
               "$ref": "#/components/schemas/Address"
             },
             "identity": {
@@ -3081,6 +3094,7 @@
               "maximum": 127
             },
             "primary_phy": {
+              "description": "The primary PHY.",
               "$ref": "#/components/schemas/Phy"
             },
             "secondary_phy": {
@@ -3163,6 +3177,7 @@
               "minimum": 0
             },
             "advertisement": {
+              "description": "The advertising data and scan response, parsed.",
               "$ref": "#/components/schemas/Advertisement"
             },
             "name": {
@@ -3312,6 +3327,7 @@
               "description": "`false` for signal strength: off until a person turns it on."
             },
             "device": {
+              "description": "The device the entity belongs to.",
               "$ref": "#/components/schemas/DiscoveryDevice"
             }
           },
@@ -3333,6 +3349,9 @@
         "summary": "Home Assistant started or stopped",
         "contentType": "text/plain",
         "payload": {
+          "description": "Home Assistant's birth and last will, on `homeassistant.status_topic`.\n`online` makes the bridge publish discovery again.",
+          "title": "HomeAssistantStatus",
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
           "$ref": "#/components/schemas/HomeAssistantState"
         }
       },
@@ -3362,6 +3381,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -3403,6 +3423,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`error`.",
               "$ref": "#/components/schemas/Status"
             },
             "error": {
@@ -3460,6 +3481,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -3501,6 +3523,7 @@
           "type": "object",
           "properties": {
             "address": {
+              "description": "The device's address, with `/random` for a random one.",
               "$ref": "#/components/schemas/Address"
             },
             "params": {
@@ -3536,6 +3559,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -3604,6 +3628,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -3651,6 +3676,7 @@
               "maximum": 65535
             },
             "params": {
+              "description": "The parameters wanted.",
               "$ref": "#/components/schemas/ParamsRequest"
             },
             "transaction": {
@@ -3675,6 +3701,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -3764,6 +3791,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -3848,6 +3876,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -3924,6 +3953,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -3965,6 +3995,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -4040,6 +4071,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -4171,6 +4203,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -4212,6 +4245,7 @@
           "type": "object",
           "properties": {
             "address": {
+              "description": "The peer's identity address.",
               "$ref": "#/components/schemas/Address"
             },
             "transaction": {
@@ -4235,6 +4269,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -4276,6 +4311,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -4355,6 +4391,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -4507,6 +4544,7 @@
           "type": "object",
           "properties": {
             "address": {
+              "description": "The advertiser.",
               "$ref": "#/components/schemas/Address"
             },
             "sid": {
@@ -4556,6 +4594,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -4624,6 +4663,7 @@
           "type": "object",
           "properties": {
             "service": {
+              "description": "The service, as in the configuration's `[[gatt_services]]`.",
               "$ref": "#/components/schemas/ServiceDef"
             },
             "transaction": {
@@ -4647,6 +4687,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -4725,6 +4766,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -4793,6 +4835,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -4834,6 +4877,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -4875,6 +4919,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -4947,6 +4992,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -5015,6 +5061,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -5088,6 +5135,7 @@
           "type": "object",
           "properties": {
             "status": {
+              "description": "`ok` or `error`.",
               "$ref": "#/components/schemas/Status"
             },
             "data": {
@@ -5388,6 +5436,7 @@
             "maximum": 65535
           },
           "address": {
+            "description": "The advertiser.",
             "$ref": "#/components/schemas/Address"
           },
           "sid": {
@@ -5749,6 +5798,7 @@
         "type": "object",
         "properties": {
           "uuid": {
+            "description": "The UUID.",
             "$ref": "#/components/schemas/Uuid"
           },
           "complete": {
@@ -5839,6 +5889,7 @@
         "type": "object",
         "properties": {
           "uuid": {
+            "description": "The service UUID.",
             "$ref": "#/components/schemas/Uuid"
           },
           "name": {
@@ -5954,21 +6005,87 @@
         "description": "A decoded beacon or sensor frame.",
         "oneOf": [
           {
+            "type": "object",
+            "properties": {
+              "format": {
+                "type": "string",
+                "const": "i_beacon"
+              }
+            },
+            "required": [
+              "format"
+            ],
+            "description": "Apple iBeacon.",
             "$ref": "#/components/schemas/IBeacon"
           },
           {
+            "type": "object",
+            "properties": {
+              "format": {
+                "type": "string",
+                "const": "alt_beacon"
+              }
+            },
+            "required": [
+              "format"
+            ],
+            "description": "AltBeacon.",
             "$ref": "#/components/schemas/AltBeacon"
           },
           {
+            "type": "object",
+            "properties": {
+              "format": {
+                "type": "string",
+                "const": "eddystone"
+              }
+            },
+            "required": [
+              "format"
+            ],
+            "description": "Eddystone.",
             "$ref": "#/components/schemas/Eddystone"
           },
           {
+            "type": "object",
+            "properties": {
+              "format": {
+                "type": "string",
+                "const": "bt_home"
+              }
+            },
+            "required": [
+              "format"
+            ],
+            "description": "BTHome v2.",
             "$ref": "#/components/schemas/BtHome"
           },
           {
+            "type": "object",
+            "properties": {
+              "format": {
+                "type": "string",
+                "const": "kkm"
+              }
+            },
+            "required": [
+              "format"
+            ],
+            "description": "KKM KBeacon.",
             "$ref": "#/components/schemas/Kkm"
           },
           {
+            "type": "object",
+            "properties": {
+              "format": {
+                "type": "string",
+                "const": "ruuvi"
+              }
+            },
+            "required": [
+              "format"
+            ],
+            "description": "Ruuvi.",
             "$ref": "#/components/schemas/Ruuvi"
           }
         ]
@@ -5977,6 +6094,7 @@
         "type": "object",
         "properties": {
           "uuid": {
+            "description": "Proximity UUID.",
             "$ref": "#/components/schemas/Uuid"
           },
           "major": {
@@ -6832,9 +6950,11 @@
         "type": "object",
         "properties": {
           "address": {
+            "description": "The address the bridge advertises and connects from.",
             "$ref": "#/components/schemas/Address"
           },
           "controller": {
+            "description": "The controller's versions, buffers and feature masks.",
             "$ref": "#/components/schemas/Capabilities"
           },
           "le_features": {
@@ -6885,7 +7005,11 @@
             "default": false
           },
           "dedup": {
-            "$ref": "#/components/schemas/Dedup"
+            "description": "Duplicate filtering.",
+            "$ref": "#/components/schemas/Dedup",
+            "default": {
+              "interval_ms": 10000
+            }
           },
           "always_report": {
             "type": "array",
@@ -6952,7 +7076,14 @@
             "default": 30
           },
           "params": {
-            "$ref": "#/components/schemas/ParamsRequest"
+            "description": "Connection parameters to ask for.",
+            "$ref": "#/components/schemas/ParamsRequest",
+            "default": {
+              "interval_min": 24,
+              "interval_max": 40,
+              "latency": 0,
+              "timeout": 400
+            }
           },
           "phys": {
             "type": "array",
@@ -7025,6 +7156,7 @@
             "maximum": 65535
           },
           "params": {
+            "description": "The parameters the controller chose.",
             "$ref": "#/components/schemas/ConnParams"
           }
         },
@@ -7077,18 +7209,23 @@
             "maximum": 65535
           },
           "address": {
+            "description": "The peer's address as connected.",
             "$ref": "#/components/schemas/Address"
           },
           "identity": {
+            "description": "The peer's identity address.",
             "$ref": "#/components/schemas/Address"
           },
           "role": {
+            "description": "The bridge's role.",
             "$ref": "#/components/schemas/Role"
           },
           "params": {
+            "description": "The connection parameters.",
             "$ref": "#/components/schemas/ConnParams"
           },
           "security": {
+            "description": "How secure the link is.",
             "$ref": "#/components/schemas/Security"
           },
           "mtu": {
@@ -7114,9 +7251,11 @@
         "type": "object",
         "properties": {
           "tx": {
+            "description": "The PHY the bridge sends on.",
             "$ref": "#/components/schemas/Phy"
           },
           "rx": {
+            "description": "The PHY the bridge receives on.",
             "$ref": "#/components/schemas/Phy"
           }
         },
@@ -7162,6 +7301,7 @@
         "type": "object",
         "properties": {
           "uuid": {
+            "description": "Its UUID.",
             "$ref": "#/components/schemas/Uuid"
           },
           "name": {
@@ -7210,6 +7350,7 @@
         "type": "object",
         "properties": {
           "uuid": {
+            "description": "Its UUID.",
             "$ref": "#/components/schemas/Uuid"
           },
           "name": {
@@ -7234,6 +7375,7 @@
             "maximum": 65535
           },
           "properties": {
+            "description": "Properties.",
             "$ref": "#/components/schemas/Properties"
           },
           "end": {
@@ -7272,6 +7414,7 @@
         "type": "object",
         "properties": {
           "uuid": {
+            "description": "Its UUID.",
             "$ref": "#/components/schemas/Uuid"
           },
           "handle": {
@@ -7318,6 +7461,7 @@
         "type": "object",
         "properties": {
           "identity": {
+            "description": "The peer's identity address.",
             "$ref": "#/components/schemas/Address"
           },
           "label": {
@@ -7412,10 +7556,14 @@
             "default": 150
           },
           "primary_phy": {
-            "$ref": "#/components/schemas/Phy"
+            "description": "Primary PHY: `le1m`, or `le_coded` for long range.",
+            "$ref": "#/components/schemas/Phy",
+            "default": "le1m"
           },
           "secondary_phy": {
-            "$ref": "#/components/schemas/Phy"
+            "description": "Secondary PHY (extended).",
+            "$ref": "#/components/schemas/Phy",
+            "default": "le1m"
           },
           "tx_power": {
             "type": [
@@ -7568,10 +7716,14 @@
             }
           },
           "read": {
-            "$ref": "#/components/schemas/Access"
+            "description": "Read access.",
+            "$ref": "#/components/schemas/Access",
+            "default": "open"
           },
           "write": {
-            "$ref": "#/components/schemas/Access"
+            "description": "Write access.",
+            "$ref": "#/components/schemas/Access",
+            "default": "open"
           },
           "value": {
             "type": "string",
@@ -7644,10 +7796,14 @@
             "description": "Its UUID."
           },
           "read": {
-            "$ref": "#/components/schemas/Access"
+            "description": "Read access.",
+            "$ref": "#/components/schemas/Access",
+            "default": "open"
           },
           "write": {
-            "$ref": "#/components/schemas/Access"
+            "description": "Write access.",
+            "$ref": "#/components/schemas/Access",
+            "default": "never"
           },
           "value": {
             "type": "string",
@@ -7853,6 +8009,7 @@
             "maximum": 65535
           },
           "features": {
+            "description": "The features it supports.",
             "$ref": "#/components/schemas/MeshFeatures"
           },
           "elements": {

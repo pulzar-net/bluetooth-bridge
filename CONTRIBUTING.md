@@ -93,8 +93,8 @@ describes:
   with every `#[asyncapi(...)]` and `#[schemars(...)]` attribute inside
   `cfg_attr`. CI fails if any crate's default build pulls in `asyncapi-rust`
   or `schemars`.
-- Doc comments are the descriptions. Name tagged-enum variants one by one
-  with `#[serde(rename = "...")]`, and give each a summary.
+- Doc comments are the descriptions. Give each tagged-enum variant a
+  summary.
 - `crates/bluetooth-bridge/tests/asyncapi.rs` holds the channels and
   operations, and fails if `docs/public/asyncapi.json` is stale. Regenerate
   it with
@@ -106,10 +106,9 @@ describes:
   A new request needs a request and a response type in `api.rs` (or one of
   the shared shapes, such as `HandleRequest` and `DoneResponse`), its arm in
   `bridge.rs`, and its two channels and operations in the test.
-- The docs workflow runs that test and the AsyncAPI validator. The
-  workspace pins the unpublished `pulzar-net/asyncapi-rust` fork with
-  `[patch.crates-io]` until an asyncapi-rust release has what the reference
-  uses; `cargo publish` ignores the patch.
+- The docs workflow runs that test and the AsyncAPI validator. When the
+  committed file is stale, it uploads the regenerated one as the
+  `asyncapi.json` artifact.
 
 ## Fuzz
 
